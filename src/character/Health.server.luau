@@ -1,0 +1,4 @@
+-- StarterPlayer > StarterCharacterScripts > Health
+-- This intentionally empty script replaces Roblox's default "Health" script,
+-- which would otherwise regenerate health on its own. Regeneration is handled
+-- by the server in PlayerService so it can pause after a player takes damage.
